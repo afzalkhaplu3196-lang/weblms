@@ -1,0 +1,233 @@
+.glassEffect {
+  background: var(--surface-color);
+  backdrop-filter: blur(12px);
+}
+
+.quickLinkItem:hover {
+  background-color: var(--primary-color-light);
+  transform: translateY(-4px);
+}
+
+.performanceStats {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.statBox {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.statIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.statLabel {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.statValue {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.chartPlaceholder {
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  padding-top: 24px;
+  border-top: 1px solid rgba(0,0,0,0.05);
+}
+
+.spatialBar {
+  width: 40px;
+  background: linear-gradient(180deg, var(--primary-color) 0%, rgba(93, 95, 239, 0.2) 100%);
+  border-radius: 8px 8px 0 0;
+  box-shadow: inset 2px 2px 4px rgba(255,255,255,0.2), 0 4px 12px var(--primary-color-light);
+  transition: all var(--transition-normal);
+}
+
+.spatialBar:hover {
+  transform: translateY(-4px);
+  filter: brightness(1.1);
+}
+
+.streakContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  text-align: center;
+}
+
+.streakDays {
+  font-size: 48px;
+  font-weight: 800;
+  color: var(--warning-color);
+  margin-bottom: 16px;
+  text-shadow: 0 4px 12px rgba(255, 165, 2, 0.2);
+}
+
+.streakText {
+  font-size: 16px;
+  color: var(--text-secondary);
+  font-weight: 600;
+  margin-left: 8px;
+}
+
+.attendanceContainer {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  height: 100%;
+}
+
+.circularProgress {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: conic-gradient(var(--success-color) 92%, var(--bg-color) 0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+}
+
+.circularProgress::before {
+  content: '';
+  position: absolute;
+  width: 64px;
+  height: 64px;
+  background-color: var(--surface-color);
+  border-radius: 50%;
+}
+
+.circularProgress span {
+  position: relative;
+  font-weight: 800;
+  font-size: 18px;
+  color: var(--text-primary);
+}
+
+.attendanceDetails p {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.attendanceDetails strong {
+  color: var(--text-primary);
+}
+
+.scheduleList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.scheduleItem {
+  display: flex;
+  gap: 16px;
+  padding: 12px;
+  border-radius: 12px;
+  background-color: rgba(0,0,0,0.02);
+  transition: all var(--transition-fast);
+}
+
+.scheduleItem:hover {
+  background-color: var(--surface-color);
+  box-shadow: var(--shadow-sm);
+  transform: translateX(4px);
+}
+
+.timeBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  min-width: 60px;
+  color: var(--primary-color);
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.scheduleContent h4 {
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.scheduleContent p {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.assignmentList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.assignmentItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+.assignmentInfo h4 {
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.assignmentInfo p {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.dueUrgent {
+  color: var(--danger-color) !important;
+  font-weight: 600;
+}
+
+.primaryBtn {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all var(--transition-fast);
+}
+
+.primaryBtn:hover {
+  box-shadow: 0 4px 12px var(--primary-color-light);
+  transform: translateY(-2px);
+}
+
+.secondaryBtn {
+  background-color: rgba(0,0,0,0.05);
+  color: var(--text-primary);
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all var(--transition-fast);
+}
+
+.secondaryBtn:hover {
+  background-color: rgba(0,0,0,0.1);
+}

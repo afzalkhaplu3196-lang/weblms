@@ -1,0 +1,131 @@
+.container {
+  padding-bottom: 40px;
+}
+
+.header {
+  margin-bottom: 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: -0.5px;
+}
+
+.subtitle {
+  font-size: 15px;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+.filters {
+  display: flex;
+  gap: 12px;
+}
+
+.filterSelect {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.1);
+  background-color: var(--surface-color);
+  font-size: 14px;
+  outline: none;
+}
+
+.card {
+  background-color: var(--surface-color);
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.itemCard {
+  border: 1px solid rgba(0,0,0,0.05);
+  border-radius: 12px;
+  padding: 20px;
+  background-color: var(--bg-color);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.itemHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.itemTitle {
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--text-primary);
+}
+
+.badge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.badge-Pending { background-color: rgba(255, 165, 2, 0.1); color: var(--warning-color); }
+.badge-Resolved { background-color: rgba(46, 213, 115, 0.1); color: var(--success-color); }
+.badge-Approved { background-color: rgba(46, 213, 115, 0.1); color: var(--success-color); }
+.badge-Rejected { background-color: rgba(255, 71, 87, 0.1); color: var(--danger-color); }
+
+.itemBody {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.itemFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+  padding-top: 12px;
+  border-top: 1px dashed rgba(0,0,0,0.1);
+  font-size: 13px;
+  color: var(--text-tertiary);
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btnApprove, .btnReject {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btnApprove {
+  background-color: var(--success-color);
+  color: white;
+}
+
+.btnReject {
+  background-color: var(--danger-color);
+  color: white;
+}
+
+.btnApprove:hover, .btnReject:hover {
+  opacity: 0.8;
+}
